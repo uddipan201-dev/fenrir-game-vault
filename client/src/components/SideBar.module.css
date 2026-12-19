@@ -1,0 +1,153 @@
+.sideBar {
+  width: 220px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  background-color: var(--bg-sidebar);
+  border-right: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px 0 0;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: block;
+  padding: 0 24px 32px;
+  text-decoration: none;
+}
+
+.logo {
+  display: block;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: var(--text-white);
+  line-height: 1;
+}
+
+.subtitle {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 3.5px;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.navItem {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 12px 24px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.navIcon {
+  flex-shrink: 0;
+}
+
+.navItem:hover {
+  color: var(--text-white);
+}
+
+.navItem:focus-visible,
+.brand:focus-visible,
+.profile:focus-visible {
+  outline: 2px solid var(--accent-glow);
+  outline-offset: -2px;
+}
+
+.active {
+  color: var(--text-white);
+  background: linear-gradient(90deg, rgba(124, 116, 255, 0.14), transparent);
+}
+
+/* glowing vertical bar on the far left of the active tab*/
+.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  bottom: 6px;
+  width: 3px;
+  background-color: var(--accent-glow);
+  border-radius: 0 4px 4px 0;
+  box-shadow: 0 0 10px var(--accent-glow);
+}
+
+.badge {
+  margin-left: auto;
+  min-width: 20px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background-color: var(--bg-pill-active);
+  color: var(--text-white);
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 24px;
+  border-top: 1px solid var(--border-color);
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.profile:hover {
+  background-color: rgba(124, 116, 255, 0.08);
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #5c52d6, #a855f7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text-white);
+  flex-shrink: 0;
+}
+
+.userName {
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-white);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.guestText {
+  font-size: 13px;
+  color: var(--text-muted);
+  transition: color 0.2s ease;
+}
+
+.profile:hover .guestText {
+  color: var(--text-white);
+}

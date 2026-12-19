@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+:root {
+  --bg-main: #12131e;
+  --bg-sidebar: #161724;
+  --bg-surface: #1e2030;
+  --bg-pill-active: #2c2f44;
+  --border-color: #26293d;
+  --accent-purple: #5c52d6;
+  --accent-glow: #7c74ff;
+  --text-white: #ffffff;
+  --text-muted: #8b90a8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-white);
+  font-family: "Inter", system-ui, sans-serif;
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* main two-column frame usedin app.jsx*/
+.appLayout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.mainArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 32px 40px;
+  min-width: 0; /*stops grid from overflowing sideways*/
+}

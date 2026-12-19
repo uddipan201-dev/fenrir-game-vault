@@ -1,0 +1,134 @@
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  max-width: 380px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 10px 14px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.searchBox:focus-within {
+  border-color: var(--accent-glow);
+  box-shadow: 0 0 0 2px rgba(124, 116, 255, 0.2);
+}
+
+.searchIcon {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.searchInput {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-white);
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.searchInput::placeholder {
+  color: var(--text-muted);
+}
+
+.searchInput::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.clearBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  padding: 2px;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+}
+
+.clearBtn:hover {
+  color: var(--text-white);
+}
+
+.authActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.demoBtn,
+.logoutBtn {
+  background-color: var(--bg-surface);
+  color: var(--text-white);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.demoBtn:hover,
+.logoutBtn:hover {
+  border-color: var(--accent-glow);
+  background-color: var(--bg-pill-active);
+}
+
+.loginBtn {
+  background-color: var(--accent-purple);
+  color: var(--text-white);
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.loginBtn:hover {
+  background-color: var(--accent-glow);
+  box-shadow: 0 0 12px rgba(124, 116, 255, 0.35);
+}
+
+.demoBtn:focus-visible,
+.loginBtn:focus-visible,
+.logoutBtn:focus-visible,
+.clearBtn:focus-visible {
+  outline: 2px solid var(--accent-glow);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .topBar {
+    flex-wrap: wrap;
+  }
+
+  .searchBox {
+    max-width: 100%;
+    width: 100%;
+  }
+}
